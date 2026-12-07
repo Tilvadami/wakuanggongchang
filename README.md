@@ -24,6 +24,16 @@
 
 Vue 3 + Vite（前端） · Node.js + Express + MySQL（后端） · 纯文字界面，无 WebGL/Canvas 依赖，移动端和桌面端均可流畅运行。
 
+## 支持作者
+
+如果这款游戏给你带来了乐趣，欢迎请我喝杯咖啡 ☕
+
+| 支付宝 | 微信 |
+| :---: | :---: |
+| ![支付宝收款码](images/alipay.png) | ![微信收款码](images/wechat.png) |
+
+> 将你的收款码图片分别保存为 `images/alipay.png` 和 `images/wechat.png`，替换上面的占位图片即可。
+
 ## License
 
 [MIT](LICENSE)
