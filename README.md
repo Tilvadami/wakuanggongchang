@@ -26,9 +26,9 @@ Vue 3 + Vite（前端） · Node.js + Express + MySQL（后端） · 纯文字�
 
 ## 支持作者
 
-如果这款游戏给你带来了乐趣，欢迎请我喝杯咖啡 ☕
+Buy me a cup of coffee☕
 
 | 支付宝 | 微信 |
 | :---: | :---: |
-| ![支付宝收款码](images/alipay.png) | ![微信收款码](images/wechat.png) |
+| ![支付宝收款码](images/alipay.jpg) | ![微信收款码](images/wechat.jpg) |
 
