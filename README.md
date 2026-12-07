@@ -32,8 +32,3 @@ Vue 3 + Vite（前端） · Node.js + Express + MySQL（后端） · 纯文字�
 | :---: | :---: |
 | ![支付宝收款码](images/alipay.png) | ![微信收款码](images/wechat.png) |
 
-> 将你的收款码图片分别保存为 `images/alipay.png` 和 `images/wechat.png`，替换上面的占位图片即可。
-
-## License
-
-[MIT](LICENSE)
